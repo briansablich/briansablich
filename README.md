@@ -21,7 +21,7 @@ Licenciado en Ciencia de Datos (UNICABA) y Técnico Universitario en Programaci�
 | **Inversión inmobiliaria en CABA** | ¿En qué barrio conviene invertir? 84.000+ publicaciones cruzadas con delitos, población y transporte, resumidas en un score por barrio | Power BI · Python · ETL |
 | **Políticas de género y empleo** | ¿Más políticas de género implican más mujeres en el empleo formal? 7 datasets públicos, análisis por provincia (2007-2023) | Python · pandas · SciPy |
 | **Sistema de gestión de traslados** | Backend real (va a producción) para gestionar viajes, choferes, vehículos, clientes y comisiones de varias empresas. Código privado | Java · Spring Boot · JWT · MySQL |
-| [**Clínica Veterinaria**](https://github.com/briansablich/clinicaveterinaria) | API REST + frontend para dueños y mascotas | Spring Boot · MySQL · Docker · Angular |
+| [**Clínica Veterinaria**](https://github.com/briansablich/clinicaVeterinaria) | API REST + frontend para dueños y mascotas · [demo](https://clinica-veterinaria-front.vercel.app) | Spring Boot · MySQL · Docker · Angular |
 
 Capturas y hallazgos de cada proyecto en el portfolio 👇
 
