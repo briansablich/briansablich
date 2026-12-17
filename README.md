@@ -22,6 +22,7 @@ Licenciado en Ciencia de Datos (UNICABA) y Técnico Universitario en Programaci�
 | [**Políticas de género y empleo**](https://github.com/briansablich/analisisPoliticasGenero) | ¿Más políticas de género implican más mujeres en el empleo formal? 7 datasets públicos, análisis por provincia (2007-2023) | Python · pandas · SciPy |
 | **Sistema de gestión de traslados** | Backend real (va a producción) para gestionar viajes, choferes, vehículos, clientes y comisiones de varias empresas. Código privado | Java · Spring Boot · JWT · MySQL |
 | [**Clínica Veterinaria**](https://github.com/briansablich/clinicaVeterinaria) | API REST + frontend para dueños y mascotas · [demo](https://clinica-veterinaria-front.vercel.app) | Spring Boot · MySQL · Docker · Angular |
+| [**Sistema de gestión de transporte**](https://github.com/briansablich/TP-SistemaGestion-AgenciaTransporte) | App web para una agencia: viajes, choferes, clientes y vehículos, con roles y mapas. Trabajo en equipo (UTN) | C# · ASP.NET · SQL Server |
 
 Capturas y hallazgos de cada proyecto en el portfolio 👇
 
